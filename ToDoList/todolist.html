@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>ToDo List</title>
+</head>
+
+<body>
+
+    <section>
+
+
+        <div class="toast"></div>
+        <div class="all">
+            <div class="inputAndAllList">
+                <form action="" method="post" class="formCreate">
+                    <input type="text" id="mainInput" placeholder="Vos tâches">
+                    <button type="submit" id="btnCreate">Create</button>
+                </form>
+                <div class="containerAllList">
+                    <div class="todo">
+                        <div class="headTodo head">Todo <span class="todoNumber"></span></div>
+                        <div class="todoContainer">
+                        </div>
+                    </div>
+                    <div class="inProgress">
+                        <div class="headInProgess head">in progress <span class="progressNumber"></span></div>
+                        <div class="inProgressContainer">
+                        </div>
+                    </div>
+                    <div class="closed">
+                        <div class="headclosed head">closed <span class="closedNumber"></span></div>
+                        <div class="closedContainer"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="trashContainer">
+                <h2>Corbeille <span class="corbeilleNumber"></span></h2>
+                <div class="trash"></div>
+            </div>
+
+        </div>
+        <!-- <div id="monElement" draggable="true">Faites-moi glisser</div>
+        <div id="maZoneDeDepot"> Hello word</div> -->
+
+        <!-- <form action="" method="post" class="formEdit">
+                <input type="text" id="edit" placeholder="Modifier">
+                <button type="submit" id="btnEdit">Modifier</button>
+                <button type="reset" id="resetEdit">Annuler</button>
+            </form> -->
+
+
+    </section>
+    <!-- <div class="check">
+        
+    </div> -->
+
+    <script src="todolist.js"></script>
+</body>
+
+</html>

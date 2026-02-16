@@ -1,0 +1,172 @@
+Exemples :
+- `00 : 00 : 00 : 000`
+- `01 : 05 : 09 : 120`
+ 
+---
+ 
+### 🔘 Trois boutons
+ 
+1. **Démarrer** (qui deviendra **Arrêter**)
+2. **Réinitialiser**
+3. **Enregistrer**
+ 
+---
+ 
+## 🧩 Étape 1 — Réfléchir avant de coder
+ 
+👉 Répondez par écrit aux questions suivantes :
+ 
+1. Que fait un chronomètre ?
+2. Le temps avance-t-il tout seul ou faut-il le mettre à jour ?
+3. À votre avis, à quoi sert `setInterval` ?
+4. Est-ce que JavaScript s’arrête quand on utilise `setInterval` ?
+ 
+---
+ 
+## 🧩 Étape 2 — Les variables du chronomètre
+ 
+Vous aurez besoin de variables pour stocker le temps.
+ 
+👉 Listez les variables nécessaires :
+- heures
+- minutes
+- secondes
+- millisecondes
+ 
+❓ Question :
+- Pourquoi ne pas utiliser **une seule variable** ?
+ 
+---
+ 
+## 🧩 Étape 3 — Comprendre `setInterval`
+ 
+`setInterval` permet d’exécuter une fonction **régulièrement**.
+ 
+👉 Exemple de réflexion (sans code) :
+- Si je veux que le temps avance…
+- Je dois augmenter une valeur…
+- De manière répétée…
+ 
+❓ Questions :
+1. À quelle fréquence faut-il mettre à jour le chronomètre ?
+2. Que renvoie `setInterval` ?
+3. Pourquoi ce retour est-il important ?
+ 
+---
+ 
+## 🧩 Étape 4 — Démarrer le chronomètre
+ 
+Lorsque l’utilisateur clique sur **Démarrer** :
+ 
+- Le chronomètre commence
+- Le bouton devient **Arrêter**
+- Le temps augmente automatiquement
+ 
+❓ Questions à se poser :
+- Que se passe-t-il si on clique deux fois sur Démarrer ?
+- Comment éviter que le chronomètre aille trop vite ?
+ 
+💡 Indice :  
+> Il faut savoir si le chronomètre est **en cours** ou **arrêté**.
+ 
+---
+ 
+## 🧩 Étape 5 — Arrêter le chronomètre
+ 
+Lorsque l’utilisateur clique sur **Arrêter** :
+ 
+- Le temps s’arrête
+- Le bouton redevient **Démarrer**
+ 
+❓ Question :
+- Quelle fonction permet d’arrêter un `setInterval` ?
+ 
+---
+ 
+## 🧩 Étape 6 — Réinitialiser le chronomètre
+ 
+Lorsque l’utilisateur clique sur **Réinitialiser** :
+ 
+- Le chronomètre s’arrête
+- Toutes les valeurs repassent à zéro
+- L’affichage est mis à jour immédiatement
+ 
+❓ Questions :
+- Faut-il arrêter l’interval avant de remettre à zéro ?
+- Que se passe-t-il si on ne le fait pas ?
+ 
+---
+ 
+## 🧩 Étape 7 — Afficher le temps
+ 
+Vous devez afficher les valeurs du temps dans le HTML.
+ 
+❓ Questions :
+- Comment afficher toujours 2 chiffres pour les heures ?
+- Pourquoi `9` doit devenir `09` ?
+- Pourquoi les millisecondes ont 3 chiffres ?
+ 
+💡 Indice :  
+> Il existe une méthode pour compléter une chaîne avec des zéros.
+ 
+---
+ 
+## 🧩 Étape 8 — Enregistrer le temps
+ 
+Lorsque l’utilisateur clique sur **Enregistrer** :
+ 
+- Le temps courant est sauvegardé
+- Plusieurs sauvegardes sont possibles
+- Les données doivent rester après rechargement de la page
+ 
+❓ Questions :
+1. Où peut-on stocker des données côté navigateur ?
+2. Pourquoi faut-il convertir les données en texte ?
+3. Peut-on stocker plusieurs valeurs ?
+ 
+---
+ 
+## 🧩 BONUS — Pour aller plus loin (facultatif)
+ 
+### ⭐ Affichage des sauvegardes
+- Afficher les temps enregistrés sous le chronomètre
+- Chaque temps doit apparaître dans une liste
+ 
+### ⭐ Amélioration de l’interface
+- Désactiver le bouton Enregistrer si le chrono est à zéro
+- Désactiver Réinitialiser si le chrono est déjà à zéro
+ 
+### ⭐ Réflexion (sans coder)
+- Le chronomètre est-il parfaitement précis ?
+- Pourquoi `setInterval` peut-il dériver ?
+- Quelle autre solution pourrait exister ?
+ 
+---
+ 
+## ❌ Erreurs fréquentes (à éviter)
+ 
+- Lancer plusieurs `setInterval`
+- Oublier `clearInterval`
+- Mettre toute la logique dans une seule fonction
+- Ne pas gérer l’état du chronomètre
+ 
+---
+ 
+## 📌 Rendu attendu
+ 
+- Un fichier `index.html`
+- Un fichier `script.js`
+- (Optionnel) un fichier `style.css`
+ 
+---
+ 
+## 🧠 Ce que vous devez retenir à la fin
+ 
+> JavaScript peut exécuter du code dans le temps  
+> sans bloquer le reste du programme.
+ 
+---
+ 
+💬 **Conseil** :  
+Si quelque chose ne fonctionne pas, posez-vous toujours la question :
+> “Est-ce que mon interval est bien contrôlé ?”

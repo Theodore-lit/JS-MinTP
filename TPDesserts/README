@@ -1,0 +1,111 @@
+🛒 Fiche d’instructions – Mini projet Panier e‑commerce (JavaScript)
+🎯 Objectif
+Mettre en place un mini système e‑commerce en JavaScript permettant de :
+
+Récupérer des produits depuis une API
+Les afficher dynamiquement
+Gérer un panier (ajout, suppression, quantités)
+Calculer le total
+Confirmer une commande
+📦 Données principales
+Variables globales
+products : contient la liste des produits récupérés depuis l’API
+cart : contient les produits ajoutés au panier avec leur quantité
+🌐 1. Récupération des données (FETCH)
+API utilisée
+https://dummyjson.com/products?limit=9
+
+Étapes
+Appeler l’API avec fetch()
+Convertir la réponse en JSON
+Transformer les données reçues pour ne garder que :
+
+id
+title → name
+price
+category
+thumbnail → image
+Stocker les produits dans le tableau products
+Initialiser l’affichage et les boutons
+🖼️ 2. Affichage des produits (renderProducts)
+Rôle
+Afficher tous les produits dans la page HTML.
+
+Fonctionnement
+Sélection du conteneur .containerg
+Boucle sur products
+Génération dynamique de cartes produit avec :
+
+image
+nom
+catégorie
+prix
+bouton Add to Cart
+Chaque produit est identifié grâce à data-id.
+
+🔎 3. Utilitaire de recherche (findProductByElement)
+Rôle
+Retrouver un produit à partir d’un bouton cliqué.
+
+Principe
+Remonter au parent .gateau
+Lire l’attribut data-id
+Rechercher le produit correspondant dans products
+🛍️ 4. Gestion du panier
+➕ Ajouter au panier (addToCart)
+Si le produit existe déjà → augmenter la quantité
+Sinon → l’ajouter avec quantity = 1
+Mettre à jour l’affichage et le bouton
+➖ Supprimer du panier (removeFromCart)
+Retirer le produit du tableau cart
+Rafraîchir l’interface
+🔄 Modifier la quantité (updateQuantity)
+Si quantité ≤ 0 → suppression automatique
+Sinon → mise à jour de la quantité
+🎛️ 5. Gestion dynamique des boutons (updateButtonState)
+Cas 1 : produit dans le panier
+Le bouton devient : [-] quantité [+]
+Couleur modifiée
+Bordure sur l’image
+Cas 2 : produit absent du panier
+Bouton réinitialisé : Add to Cart
+Styles par défaut
+🧾 6. Affichage du panier (updateCartDisplay)
+Calculs
+Nombre total d’articles
+Montant total du panier
+États possibles
+🟡 Panier vide
+Message informatif
+Illustration
+🟢 Panier rempli
+Liste des produits
+Quantité × prix
+Bouton de suppression
+Total général
+Bouton Confirm Order
+✅ 7. Confirmation de commande
+showOrderConfirmation()
+Affiche une alerte de confirmation
+startNewOrder()
+Vide le panier
+Réinitialise tous les boutons produits
+🚀 8. Initialisation des événements (initButtons)
+Rôle
+Attacher les événements click aux boutons Add to Cart.
+
+Sécurité
+Empêche le double ajout si les boutons + / - sont déjà affichés
+🧠 Compétences travaillées
+fetch & Promises
+Manipulation du DOM
+Tableaux & méthodes (map, find, reduce, filter)
+Gestion d’état (panier)
+UX dynamique
+📌 Améliorations possibles
+LocalStorage pour sauvegarder le panier
+Modale de confirmation
+Responsive design
+Filtrage par catégorie
+Recherche produit
+✅ Projet idéal pour pratiquer JavaScript, DOM et logique e‑commerce.

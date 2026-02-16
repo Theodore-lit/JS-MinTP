@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ballon move</title>
+    <style>
+        #ballon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: orange;
+            position: absolute;
+            top: 10px;
+            left: 0px;
+        }
+
+        .right {
+            transform: translateX(500px);
+        }
+
+        .top {
+            transform: translateY(0);
+        }
+
+        .left {
+            transform: translateX(0);
+        }
+
+        .bottom {
+            transform: translateY(500px);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="ballon"></div>
+    <script src="ballon.js"></script>
+</body>
+
+</html>

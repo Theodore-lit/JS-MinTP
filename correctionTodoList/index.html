@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo Drag & Drop</title>
+  <link rel="shortcut icon" href="https://unsplash.it/32/32" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- Notifications -->
+  <div id="notification"></div>
+ 
+  <!-- Ajout de tâche -->
+  <div class="add-task">
+    <input type="text" id="taskInput" placeholder="Nouvelle tâche..." />
+    <button id="addBtn">Create</button>
+  </div>
+ 
+  <!-- Colonnes -->
+  <div class="board">
+ 
+    <div class="column" data-status="todo">
+      <h3>TODO (<span id="todoCount">0</span>)</h3>
+      <div class="task-list" id="todo"></div>
+    </div>
+ 
+    <div class="column" data-status="progress">
+      <h3>IN PROGRESS (<span id="progressCount">0</span>)</h3>
+      <div class="task-list" id="progress"></div>
+    </div>
+ 
+    <div class="column" data-status="done">
+      <h3>CLOSED (<span id="doneCount">0</span>)</h3>
+      <div class="task-list" id="done"></div>
+    </div>
+ 
+  </div>
+ 
+  <!-- Corbeille -->
+  <div class="trash">
+    <h3>🗑 Corbeille</h3>
+    <div id="trashList"></div>
+  </div>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
+ 

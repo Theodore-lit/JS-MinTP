@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="style.css" rel="stylesheet">
+    <title>My Shop</title>
+</head>
+
+<body class=" bg-slate-200">
+    <header>
+        <h1 class="text-3xl font-bold text-center m-4 text-orange-500">My Shop</h1>
+    </header>
+    <main class="flex mt-20">
+        <div class="fixed" >
+            <input type="text" id="search" placeholder="Rechercher..."
+                class="p-1 rounded-md border-2 border-slate-500 ms-10 outline-none">
+            <div>
+                <h2 class="py-2 ms-10 font-bold text-orange-500 text-lg">Product's Category</h2>
+                <div class="flex flex-col">
+                    <p class="my-2 ms-10 w-0 cursor-pointer font-bold text-base text-slate-500 hover:text-orange-500"
+                        id="all">All</p>
+                    <p class="my-2 ms-10 w-0 cursor-pointer font-bold text-base text-slate-500 hover:text-orange-500"
+                        id="beauty">Beauty</p>
+                    <p class="my-2 ms-10 w-0 cursor-pointer font-bold text-base text-slate-500 hover:text-orange-500"
+                        id="furniture">Furtinure
+                    </p>
+                    <p class="my-2 ms-10 w-0 cursor-pointer font-bold text-base text-slate-500 hover:text-orange-500"
+                        id="grocerie">Groceries
+                    </p>
+                    <p class="my-2 ms-10 w-0 cursor-pointer font-bold text-base text-slate-500 hover:text-orange-500"
+                        id="fragrance">Fragrances
+                    </p>
+                </div>
+            </div>
+
+        </div>
+        <div id="products" class="flex flex-wrap w-[70%] gap-8 m-auto justify-center"></div>
+    </main>
+    <!-- <div class="flex h-[200px] w-[500px] justify-center m-5 bg-slate-500">
+        <div class="p-3 w-1/2 bg-white">
+            <h3 class="text-center pb-3 text-2xl">rt</h3>
+            <p class="p-1" >Prix: $</p>
+            <p class="p-1" >Garantie: </p>
+            <button class="border-[1px] p-1 rounded-md border-orange-500 text-slate-500 text-sm mt-8">Acheter</button>
+        </div>
+        <div class="w-1/2">
+            <img src="" alt="" srcset="" class="w-full object-cover h-full">
+        </div>
+    </div> -->
+    <script src="script.js"></script>
+</body>
+
+</html>
